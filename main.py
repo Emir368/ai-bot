@@ -19,7 +19,7 @@ async def hello(ctx):
 async def heh(ctx, count_heh = 5):
     await ctx.send("he" * count_heh)
 
-@bot.command()
+
 @bot.command()
 async def check(ctx):
     if not ctx.message.attachments:
