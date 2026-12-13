@@ -1,0 +1,4 @@
+0 Yılan
+1 Aslan
+2 Kaplan
+3 Kedi
